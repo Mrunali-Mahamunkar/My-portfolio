@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bolder" href="#">MyPortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="bg-dark text-white text-center d-flex align-items-center" style="height:100vh;">
+    <div class="container">
+      <h1 class="display-4">Hi, I'm <span class="text-info fw-bolder">Mrunali Mahamunkar</span></h1>
+      <p class="lead">A Java Full Stack Developer</p>
+      <a href="#projects" class="btn btn-info btn-lg m-2">View My Work</a>
+      <a href="pdf/Mrunali_Mahamunkar (1).pdf" target="_blank" class="btn btn-outline-light btn-lg m-2">Download Resume</a>
+    </div>
+  </section>
+
+  <section id="about" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">About Me</h2>
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+          <img src="Images/MyImage.jpg" alt="Profile" class="rounded-circle img-fluid" style="height: 200px;">
+        </div>
+        <div class="col-md-8">
+          <p>Hi, I’m Mrunali Mahamunkar, a passionate Full Stack Developer, with a keen eye for clean, efficient, and user-friendly solutions. I enjoy turning ideas into interactive experiences and continuously learning new technologies to create impactful projects. My goal is to craft software that not only works but delights users.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">Skills</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <p><strong>HTML</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark" style="width: 90%;">90%</div>
+          </div>
+          <p><strong>CSS</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark" style="width: 85%;">85%</div>
+          </div>
+          <p><strong>Bootstrap</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark" style="width: 75%;">75%</div>
+          </div>
+          <p><strong>MySQL</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark" style="width: 80%;">80%</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <p><strong>JavaScript</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark text-dark" style="width: 70%;">70%</div>
+          </div>
+          <p><strong>React</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark" style="width: 70%;">70%</div>
+          </div>
+          <p><strong>Java</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark" style="width: 85%;">85%</div>
+          </div>
+          <p><strong>Spring Boot</strong></p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info text-dark" style="width: 80%;">80%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">Projects</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card mb-4">
+            <img src="Images/recipeBook.jpg" class="card-img-top" alt="Project 1">
+            <div class="card-body">
+              <h5 class="card-title">Recipe Book</h5>
+              <p class="card-text pt-2">A simple and user-friendly React application that allows users to add, edit, delete, search, and save recipes using localStorage.     
+                It features a clean UI, pagination, searching and persistent data storage, making it easy to manage and browse everyday recipes.</p>
+              <a href="https://save-recipe.netlify.app/" class="btn btn-info btn-sm link">Live Demo</a>
+              <a href="https://github.com/Mrunali-Mahamunkar/recipe-saver.git" class="btn btn-outline-dark btn-sm">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card mb-4">
+            <img src="Images/projectImage.jpg" class="card-img-top p1" alt="Project 2">
+            <div class="card-body">
+              <h5 class="card-title">Personal Expense Tracker</h5>
+              <p class="card-text">A React-based app that helps users track daily expenses with features like adding, deleting, and categorizing transactions. It includes charts for visualization, localStorage support for saving data, and a simple clean UI.</p>
+              <a href="https://personal-expense-checker.netlify.app/" class="btn btn-info btn-sm link">Live Demo</a>
+              <a href="https://github.com/Mrunali-Mahamunkar/personal-expense-tracker.git" class="btn btn-outline-dark btn-sm">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card mb-4">
+            <img src="Images/PortfolioImage.jpg" class="card-img-top" alt="Project 3">
+            <div class="card-body">
+              <h5 class="card-title">My Portfolio</h5>
+              <p class="card-text">A responsive personal portfolio built using HTML, CSS, and Bootstrap. It showcases my projects, skills, and experience in a clean, modern layout with smooth navigation and mobile-friendly design.</p>
+              <a href="#" class="btn btn-info btn-sm link">Live Demo</a>
+              <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">Education</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title">Java Full Stack Development Course (2025 Ongoing)</h5>
+              <p class="card-text">ItVedant Institute</p>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title">B.Sc IT</h5>
+              <p class="card-text">Mumbai University (2021 - 2024)</p>
+              <p class="card-text"><strong>CGPA:</strong> 9.40</p>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title">HSC</h5>
+              <p class="card-text">VBDBA College Mandangad (2019 - 2021)</p>
+              <p class="card-text"><strong>Percentage:</strong> 85%</p>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title">SSC</h5>
+              <p class="card-text">New English School (2019)</p>
+              <p class="card-text"><strong>Percentage:</strong> 79.80%</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Me</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form action="https://formsubmit.co/mrunalimahamunkar2003.gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="box">
+
+            <div class="mb-3">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+            </div>
+
+            <div class="mb-3">
+              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+            </div>
+
+            <div class="mb-3">
+              <textarea name="message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-info w-100">Send Message</button>
+          </form>
+          
+          <div class="text-center mt-4">
+            <a href="https://github.com/Mrunali-Mahamunkar" class="mx-2"><i class="bi bi-github"></i></a>
+            <a href="linkedin.com/in/mrunali-mahamunkar" class="mx-2"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.instagram.com/invites/contact/?igsh=1afcvwflz18mb&utm_content=ico5491" class="mx-2"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy 2025 Mrunali Mahamunkar. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
